@@ -5,146 +5,251 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Ashitabh Srivastava — Aspiring Software Engineer passionate about C++, DSA, Full-Stack Development, and AI integration.">
-    <title>Ashitabh Srivastava | Portfolio</title>
+        content="Ashitabh Srivastava — Software Engineer focused on C++, Data Structures & Algorithms, Full-Stack Development, and AI-powered applications.">
+    <meta name="theme-color" content="#101014">
+
+    <title>Ashitabh Srivastava | Software Engineer Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <header id="top" class="navbar">
-        <a href="#home" class="logo">AS<span>.</span></a>
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#achievements">Achievements</a>
-            <a href="#connect">Connect</a>
-        </nav>
+    <header class="site-header" id="top">
+        <div class="navbar">
+            <a href="#home" class="logo" aria-label="Ashitabh Srivastava — Home">AS<span>.</span></a>
+
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#achievements">Achievements</a>
+                <a href="#connect">Connect</a>
+            </nav>
+        </div>
     </header>
-    <hr>
+
     <main>
         <section id="home" class="hero">
             <div class="hero-content">
-                <h1>Ashitabh Srivastava</h1>
-                <p>Aspiring Software Engineer</p>
-                <p>Passionate about Problem Solving and Building Impactful Software.</p>
-                <p><b>C++ • DSA • Full-Stack Development • AI Integration</b></p>
+                <span class="hero-greeting">HELLO, I'M</span>
 
-                <ul>
-                    <li><a href="resume.pdf" rel="noopener noreferrer" target="_blank">📄View Resume</a></li>
-                    <li><a href="https://www.linkedin.com/in/ashitabh-sri/" rel="noopener noreferrer" target="_blank">💼
-                            LinkedIn</a></li>
-                    <li><a href="https://github.com/ashitabh-sri" rel="noopener noreferrer" target="_blank">💻
-                            GitHub</a></li>
-                </ul>
+                <h1>Ashitabh Srivastava<span>.</span></h1>
+
+                <h2>Aspiring Software Engineer</h2>
+
+                <p class="hero-description">
+                    I enjoy solving complex problems and building impactful software.
+                    Currently exploring Full-Stack Development and AI to turn ideas
+                    into practical applications.
+                </p>
+
+                <div class="hero-tech">
+                    <span>C++</span>
+                    <span>Data Structures & Algorithms</span>
+                    <span>Full-Stack Development</span>
+                    <span>AI Integration</span>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="resume.pdf" class="btn-primary" target="_blank" rel="noopener noreferrer">View Resume</a>
+
+                    <a href="mailto:ashitabhsrivastava@gmail.com" class="btn-secondary">Contact Me</a>
+                </div>
             </div>
 
             <div class="hero-image">
-                <img src="images/profile.jpg" alt="Ashitabh Srivastava">
+                <img src="images/profile.jpg" alt="Portrait of Ashitabh Srivastava">
             </div>
         </section>
-        <hr>
 
-        <section id="about">
-            <h2>About Me</h2>
-            <p>Get to know more about my journey, interests, and career goals.</p>
-            <p>My name is Ashitabh Srivastava, and I am pursuing a B.Tech degree in Computer Science & Engineering,
-                graduating
-                in 2028. I have a strong foundation in C++ and Data Structures & Algorithms, and I am currently
-                expanding my skills in Full-Stack Development to build scalable applications. My goal is to
-                combine software engineering with AI to create impactful solutions that solve real-world problems.</p>
-            <p>
-                🎓 B.Tech in Computer Science & Engineering | Expected Graduation: 2028
-            </p>
+        <section id="about" class="about">
+            <div class="section-container">
+                <div class="section-heading">
+                    <span class="section-label">GET TO KNOW</span>
+
+                    <h2>About Me<span>.</span></h2>
+                </div>
+
+                <div class="about-content">
+                    <p>
+                        I'm a Computer Science & Engineering undergraduate with a
+                        strong foundation in C++ and Data Structures & Algorithms.
+                        I'm expanding my skills in Full-Stack Development and
+                        exploring AI integration to build practical, impactful
+                        applications. I enjoy solving challenging problems and
+                        turning ideas into well-engineered software.
+                    </p>
+
+                    <p class="about-education">
+                        B.Tech in Computer Science & Engineering
+                        <span>Expected Graduation: 2028</span>
+                    </p>
+                </div>
+            </div>
         </section>
-        <hr>
 
-        <section id="skills">
-            <h2>Skills</h2>
-            <p>Technologies and tools I use to build software and continuously improve my development skills.</p>
+        <section id="skills" class="skills">
+            <div class="section-container">
+                <div class="section-heading">
+                    <span class="section-label">A LOOK AT</span>
 
-            <h3>Technical Skills</h3>
-            <ul>
-                <li>C++</li>
-                <li>Data Structures & Algorithms</li>
-                <li>Python</li>
-                <li>Java</li>
-                <li>HTML</li>
-                <li>CSS</li>
-            </ul>
+                    <h2>My Skills<span>.</span></h2>
 
-            <h3>Currently Learning</h3>
-            <ul>
-                <li>Full-Stack Development</li>
-                <li>Artificial Intelligence</li>
-            </ul>
+                    <p>Technologies and concepts I use to solve problems and build software.</p>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <h3>Programming Languages</h3>
+
+                        <ul class="skill-list">
+                            <li>C++</li>
+                            <li>Python</li>
+                            <li>Java</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Core Computer Science</h3>
+
+                        <ul class="skill-list">
+                            <li>Data Structures & Algorithms</li>
+                            <li>Object-Oriented Programming</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Full-Stack Development</h3>
+
+                        <ul class="skill-list">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="currently-learning">
+                    <h3>Currently Strengthening</h3>
+                    <div class="skill-list">
+                        <span>JavaScript</span>
+                        <span>DBMS</span>
+                        <span>Operating Systems</span>
+                        <span>Computer Networks</span>
+                    </div>
+                </div>
+            </div>
         </section>
-        <hr>
 
-        <section id="projects">
-            <h2>Projects</h2>
-            <p>
-                Projects are currently under development.
-                Check back soon to explore my work!
-            </p>
+        <section id="projects" class="projects">
+            <div class="section-container">
+                <div class="section-heading">
+                    <span class="section-label">HERE ARE MY</span>
+
+                    <h2>Featured Projects<span>.</span></h2>
+                </div>
+
+                <div class="projects-placeholder">
+                    <p>I'm currently working on projects. Stay tuned for updates.</p>
+                </div>
+            </div>
         </section>
-        <hr>
 
-        <section id="achievements">
-            <h2>Achievements</h2>
-            <p>Highlights of my competitive programming journey, certifications, and coding milestones across multiple
-                platforms.</p>
+        <section id="achievements" class="achievements">
+            <div class="section-container">
+                <div class="section-heading">
+                    <span class="section-label">RECORD OF THE</span>
 
-            <h3>Competitive Programming</h3>
-            <ul>
-                <li>6★ Problem Solving | HackerRank</li>
-                <li>5★ C++ | HackerRank</li>
-                <li>3★ | CodeChef</li>
-                <li>LeetCode Rating: 1700</li>
-                <li>Codeforces Rating: 1200</li>
-            </ul>
+                    <h2>Key Achievements<span>.</span></h2>
 
-            <h3>Certifications</h3>
-            <ul>
-                <li>Problem Solving (Intermediate)</li>
-                <li>Problem Solving (Basic)</li>
-                <li>C++ with Beginner DSA (Roadmap)</li>
-                <li>Data Structures</li>
-                <li>Python with Beginner DSA (Roadmap)</li>
-                <li>Python (Basic)</li>
-                <li>Java (Basic)</li>
-            </ul>
+                    <p>
+                        Highlights of my competitive programming journey,
+                        certifications, and coding milestones.
+                    </p>
+                </div>
 
-            <h3>Milestones</h3>
-            <ul>
-                <li>2600+ Problems Solved Across Platforms</li>
-                <li>3 Diamond Badges on CodeChef</li>
-                <li>97% in C++ Skill Test | CodeChef</li>
-                <li>3 Badges on LeetCode</li>
-            </ul>
+                <div class="achievements-grid">
+                    <div class="achievement-card">
+                        <h3>Competitive Programming</h3>
+                        <ul>
+                            <li>6★ Problem Solving | HackerRank</li>
+                            <li>5★ C++ | HackerRank</li>
+                            <li>3★ | CodeChef</li>
+                            <li>LeetCode Rating: 1700</li>
+                            <li>Codeforces Rating: 1200</li>
+                        </ul>
+                    </div>
+
+                    <div class="achievement-card">
+                        <h3>Certifications</h3>
+                        <ul>
+                            <li>Problem Solving (Intermediate)</li>
+                            <li>Problem Solving (Basic)</li>
+                            <li>C++ with Beginner DSA (Roadmap)</li>
+                            <li>Data Structures</li>
+                            <li>Python with Beginner DSA (Roadmap)</li>
+                            <li>Python (Basic)</li>
+                            <li>Java (Basic)</li>
+                        </ul>
+                    </div>
+
+                    <div class="achievement-card">
+                        <h3>Milestones</h3>
+                        <ul>
+                            <li>2600+ Problems Solved Across Platforms</li>
+                            <li>3 Diamond Badges on CodeChef</li>
+                            <li>97% in C++ Skill Test | CodeChef</li>
+                            <li>3 Badges on LeetCode</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
         </section>
-        <hr>
 
-        <section id="connect">
-            <h2>Connect</h2>
-            <p>Feel free to connect with me, explore my work, or reach out regarding internships, opportunities, or
-                collaborations.</p>
-            <ul>
-                <li><a href="mailto:ashitabhsrivastava@gmail.com">Email</a></li>
-                <li><a href="https://www.linkedin.com/in/ashitabh-sri/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-                <li><a href="https://github.com/ashitabh-sri" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-                <li><a href="https://leetcode.com/u/ashitabh_sri" target="_blank" rel="noopener noreferrer">LeetCode</a></li>
-                <li><a href="https://www.codechef.com/users/ashitabh_sri" target="_blank"rel="noopener noreferrer">CodeChef</a></li>
-                <li><a href="https://codeforces.com/profile/ashitabh_sri" target="_blank" rel="noopener noreferrer">Codeforces</a></li>
-                <li><a href="https://www.hackerrank.com/profile/ashitabh_sri" target="_blank" rel="noopener noreferrer">HackerRank</a></li>
-            </ul>
+        <section id="connect" class="connect">
+            <div class="section-container">
+
+                <div class="section-heading">
+                    <span class="section-label">I WOULD LOVE</span>
+
+                    <h2>To Connect<span>.</span></h2>
+
+                    <p>
+                        Feel free to explore my work or reach out regarding
+                        internships, opportunities, and collaborations.
+                    </p>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/ashitabh-sri/" target="_blank"
+                        rel="noopener noreferrer">LinkedIn</a>
+
+                    <a href="https://github.com/ashitabh-sri" target="_blank" rel="noopener noreferrer">GitHub</a>
+
+                    <a href="https://leetcode.com/u/ashitabh_sri" target="_blank" rel="noopener noreferrer">LeetCode</a>
+
+                    <a href="https://www.codechef.com/users/ashitabh_sri" target="_blank"
+                        rel="noopener noreferrer">CodeChef</a>
+
+                    <a href="https://codeforces.com/profile/ashitabh_sri" target="_blank"
+                        rel="noopener noreferrer">Codeforces</a>
+
+                    <a href="https://www.hackerrank.com/profile/ashitabh_sri" target="_blank"
+                        rel="noopener noreferrer">HackerRank</a>
+                </div>
+
+            </div>
         </section>
     </main>
-    <hr>
+
     <footer>
         <p>© 2026 Ashitabh Srivastava</p>
-        <p>Built with HTML & CSS. More improvements coming soon! 🚀</p>
+        <p>Designed & Built with HTML and CSS.</p>
     </footer>
 </body>
 
