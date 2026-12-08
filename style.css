@@ -650,6 +650,16 @@ section {
     transition: color 0.25s ease;
 }
 
+.certification-list li>span:first-child {
+    flex: 1;
+    min-width: 0;
+}
+
+.certification-list li a {
+    color: inherit;
+    text-decoration: none;
+}
+
 .certification-list li:hover {
     color: #d5a8ff;
 }
@@ -678,6 +688,12 @@ section {
     background: linear-gradient(135deg, #30223f, #211c2c);
     border: 1px solid #58416f;
     border-radius: 11px;
+    transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.milestone-highlight:hover {
+    background: #282233;
+    border-color: #76549b;
 }
 
 .milestone-value {
@@ -715,15 +731,19 @@ section {
     display: flex;
     flex-direction: column;
     gap: 5px;
-    padding: 9px 0;
-    border-bottom: 1px solid #302c37;
+    padding: 9px 10px;
+    margin: 4px 0;
+    border: 1px solid transparent;
+    border-radius: 9px;
     color: #d0ccd7;
     font-size: 14px;
-    transition: color 0.25s ease;
+    transition: background 0.3s ease, border-color 0.3s ease;
+    border-bottom: 1px solid #302c37;
 }
 
 .milestone-list li:hover {
-    color: #d5a8ff;
+    background: #282233;
+    border-color: #76549b;
 }
 
 .milestone-platform {
@@ -769,7 +789,10 @@ section {
 }
 
 .social-links a {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
     padding: 12px 22px;
     background: #191820;
     border: 1px solid #393344;
@@ -779,6 +802,14 @@ section {
     font-weight: 500;
     text-decoration: none;
     transition: all 0.3s ease;
+}
+
+.social-links a img,
+.social-links a svg {
+    width: 20px;
+    height: 20px;
+    display: block;
+    flex-shrink: 0;
 }
 
 .social-links a:hover {
