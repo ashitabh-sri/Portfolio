@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://ashitabh-sri.github.io/Portfolio/sitemap.xml
