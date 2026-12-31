@@ -1,3 +1,11 @@
+@font-face {
+    font-family: 'Inter';
+    src: url('fonts/inter-latin.woff2') format('woff2');
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+}
+
 /* Universal Styles */
 html {
     scroll-behavior: smooth;
@@ -18,7 +26,6 @@ body {
 section {
     scroll-margin-top: 80px;
 }
-
 
 /* Navigation Bar */
 .site-header {
